@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="App2_Chapter2" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="E2h-Pc-h7E">
+                                <rect key="frame" x="225" y="744" width="98" height="48"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="98" id="jcu-Qg-UMn"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="NEXT">
+                                    <color key="baseBackgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="clickNextButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="bCa-iW-EJe"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vnl-lL-ZSD">
+                                <rect key="frame" x="70" y="744" width="41" height="48"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="18"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" title="SKIP">
+                                    <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <connections>
+                                    <action selector="clickSkipButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="BU2-3P-ei1"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Remember to keep track of your professional accomplishments." textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uqg-A6-TRv">
+                                <rect key="frame" x="40" y="603.33333333333337" width="313" height="40.666666666666629"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="1kP-ld-rHa">
+                                <rect key="frame" x="80" y="744" width="233" height="48"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="7T5-8Y-sPc"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Start">
+                                    <color key="baseBackgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </buttonConfiguration>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Track your work and get the result" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1eL-Ul-1UT">
+                                <rect key="frame" x="40" y="511.66666666666669" width="313" height="71.666666666666686"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="30"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <pageControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" numberOfPages="3" translatesAutoresizingMaskIntoConstraints="NO" id="MQi-F3-1jG">
+                                <rect key="frame" x="160" y="456" width="73" height="25.666666666666686"/>
+                                <color key="currentPageIndicatorTintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </pageControl>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Candidate" translatesAutoresizingMaskIntoConstraints="NO" id="q8x-ly-8vo">
+                                <rect key="frame" x="48" y="64" width="297" height="362"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="uqg-A6-TRv" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" constant="40" id="0dy-09-ZlR"/>
+                            <constraint firstItem="1kP-ld-rHa" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="80" id="3bd-81-vmf"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="1eL-Ul-1UT" secondAttribute="trailing" constant="40" id="6Yb-Cf-3Ih"/>
+                            <constraint firstItem="vnl-lL-ZSD" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="70" id="B1c-hO-zYc"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="1kP-ld-rHa" secondAttribute="trailing" constant="80" id="EO4-zL-Yam"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="E2h-Pc-h7E" secondAttribute="trailing" constant="70" id="FTe-sc-a3c"/>
+                            <constraint firstItem="uqg-A6-TRv" firstAttribute="top" secondItem="1eL-Ul-1UT" secondAttribute="bottom" constant="20" id="Gin-mc-fHB"/>
+                            <constraint firstAttribute="bottom" secondItem="1kP-ld-rHa" secondAttribute="bottom" constant="60" id="H5l-aO-u4n"/>
+                            <constraint firstItem="vnl-lL-ZSD" firstAttribute="bottom" secondItem="1kP-ld-rHa" secondAttribute="bottom" id="L4a-jL-3cb"/>
+                            <constraint firstItem="1kP-ld-rHa" firstAttribute="top" secondItem="uqg-A6-TRv" secondAttribute="bottom" constant="100" id="PLB-8h-qcs"/>
+                            <constraint firstItem="E2h-Pc-h7E" firstAttribute="top" secondItem="1kP-ld-rHa" secondAttribute="top" id="VB3-Lj-Z9R"/>
+                            <constraint firstItem="q8x-ly-8vo" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="XOd-sO-fzP"/>
+                            <constraint firstItem="1eL-Ul-1UT" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="40" id="YOh-zD-DE4"/>
+                            <constraint firstItem="MQi-F3-1jG" firstAttribute="top" secondItem="q8x-ly-8vo" secondAttribute="bottom" constant="30" id="ZMd-os-24h"/>
+                            <constraint firstItem="1kP-ld-rHa" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="ZXW-6F-Esm"/>
+                            <constraint firstItem="MQi-F3-1jG" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="bRb-Pf-TfO"/>
+                            <constraint firstItem="uqg-A6-TRv" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="bn2-bN-ulu"/>
+                            <constraint firstItem="1eL-Ul-1UT" firstAttribute="top" secondItem="MQi-F3-1jG" secondAttribute="bottom" constant="30" id="dGQ-7f-4SR"/>
+                            <constraint firstItem="E2h-Pc-h7E" firstAttribute="bottom" secondItem="1kP-ld-rHa" secondAttribute="bottom" id="fkd-Xw-3nf"/>
+                            <constraint firstItem="vnl-lL-ZSD" firstAttribute="top" secondItem="1kP-ld-rHa" secondAttribute="top" id="hcM-b9-ClE"/>
+                            <constraint firstAttribute="trailing" secondItem="uqg-A6-TRv" secondAttribute="trailing" constant="40" id="ilk-OB-hsD"/>
+                            <constraint firstItem="1eL-Ul-1UT" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="tzu-CK-Gc5"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="contentPage" destination="uqg-A6-TRv" id="mgM-bA-bdg"/>
+                        <outlet property="headImage" destination="q8x-ly-8vo" id="r0d-Od-id3"/>
+                        <outlet property="nextButton" destination="E2h-Pc-h7E" id="Iep-mQ-HjC"/>
+                        <outlet property="pageControl" destination="MQi-F3-1jG" id="4pD-Ez-QMt"/>
+                        <outlet property="skipButton" destination="vnl-lL-ZSD" id="lLV-bq-4c9"/>
+                        <outlet property="startButton" destination="1kP-ld-rHa" id="omw-ui-vYv"/>
+                        <outlet property="titlePage" destination="1eL-Ul-1UT" id="rSQ-xJ-Zeq"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-897" y="104"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="Candidate" width="297" height="362"/>
+    </resources>
+</document>
